@@ -1,0 +1,611 @@
+{
+  "badges": [
+    {
+      "label": "SEADEX",
+      "match": "^SeaDex",
+      "fields": [
+        "seadex"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-SeaDex.svg",
+      "color": "#b4befe",
+      "border": "#b4befe"
+    },
+    {
+      "label": "4K",
+      "match": "^2160p$",
+      "fields": [
+        "resolution"
+      ],
+      "group": "resolution",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-4k.svg",
+      "color": "#f9e2af",
+      "border": "#f9e2af"
+    },
+    {
+      "label": "1440p",
+      "match": "^1440p$",
+      "fields": [
+        "resolution"
+      ],
+      "group": "resolution",
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/resolution/1440p.png?rev=d277dc1a5ce9",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "1080p",
+      "match": "^1080p$",
+      "fields": [
+        "resolution"
+      ],
+      "group": "resolution",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-1080p.svg",
+      "color": "#f9e2af",
+      "border": "#f9e2af"
+    },
+    {
+      "label": "720p",
+      "match": "^720p$",
+      "fields": [
+        "resolution"
+      ],
+      "group": "resolution",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-720p.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "576p",
+      "match": "^576p$",
+      "fields": [
+        "resolution"
+      ],
+      "group": "resolution",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-576p.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "480p",
+      "match": "^480p$",
+      "fields": [
+        "resolution"
+      ],
+      "group": "resolution",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-480p.svg",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "360p",
+      "match": "^360p$",
+      "fields": [
+        "resolution"
+      ],
+      "group": "resolution",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-360p.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "240p",
+      "match": "^240p$",
+      "fields": [
+        "resolution"
+      ],
+      "group": "resolution",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-240p.svg",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "144p",
+      "match": "^144p$",
+      "fields": [
+        "resolution"
+      ],
+      "group": "resolution",
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/resolution/144p.png?rev=4c86ab0bf929",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "Remux",
+      "match": "^BluRay REMUX$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-remux.svg",
+      "color": "#a6e3a1",
+      "border": "#a6e3a1"
+    },
+    {
+      "label": "BluRay",
+      "match": "^BluRay$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-bluray.svg",
+      "color": "#89b4fa",
+      "border": "#89b4fa"
+    },
+    {
+      "label": "WEB-DL",
+      "match": "^WEB\\-DL$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-webdl.svg",
+      "color": "#f38ba8",
+      "border": "#f38ba8"
+    },
+    {
+      "label": "WEBRip",
+      "match": "^WEBRip$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-webrip.svg",
+      "color": "#f38ba8",
+      "border": "#f38ba8"
+    },
+    {
+      "label": "HDRip",
+      "match": "^HDRip$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/quality/hdrip.png?rev=de787b811e1c",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "HC HDRip",
+      "match": "^HC HD\\-Rip$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/quality/hc-hdrip.png?rev=e9bbb4e4e745",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "DVDRip",
+      "match": "^DVDRip$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-DVDRip.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "HDTV",
+      "match": "^HDTV$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-HDTV.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "SCR",
+      "match": "^SCR$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-DVDScr.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "TC",
+      "match": "^TC$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/quality/tc.png?rev=69c968f567a9",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "TS",
+      "match": "^TS$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/quality/ts.png?rev=19f74964f3ee",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "CAM",
+      "match": "^CAM$",
+      "fields": [
+        "quality"
+      ],
+      "group": "quality",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-CAM.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "IMAX Enhanced",
+      "match": "(?i)(?<![\\s\\S])(?=[\\s\\S]*?(?:(?<![A-Za-z0-9])imax[-_. ]?enhanced(?![A-Za-z0-9])))",
+      "group": "imax",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-IMAX-enhanced.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "IMAX",
+      "match": "(?i)(?<![\\s\\S])(?=[\\s\\S]*?(?:(?<![A-Za-z0-9])imax(?![A-Za-z0-9])))(?![\\s\\S]*(?:(?<![A-Za-z0-9])imax[-_. ]?enhanced(?![A-Za-z0-9])))",
+      "group": "imax",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-IMAX.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "DV · HDR10+",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DV(?!\\S))(?=[\\s\\S]*(?<!\\S)HDR10\\+(?!\\S))",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-DVHDR10p.svg",
+      "color": "#FFFFFF",
+      "border": "#89b4fa"
+    },
+    {
+      "label": "DV · HDR10",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DV(?!\\S))(?=[\\s\\S]*(?<!\\S)HDR10(?!\\S))",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-DVHDR10.svg",
+      "color": "#FFFFFF",
+      "border": "#89b4fa"
+    },
+    {
+      "label": "DV · HDR",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DV(?!\\S))(?=[\\s\\S]*(?<!\\S)HDR(?!\\S))",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-DVHDR.svg",
+      "color": "#FFFFFF",
+      "border": "#89b4fa"
+    },
+    {
+      "label": "DV",
+      "match": "^DV$",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/badges/white-DV.svg",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "HDR10+",
+      "match": "^HDR10\\+$",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-HDR10Plus.svg",
+      "color": "#cba6f7",
+      "border": "#cba6f7"
+    },
+    {
+      "label": "HDR10",
+      "match": "^HDR10$",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-HDR10.svg",
+      "color": "#cba6f7",
+      "border": "#cba6f7"
+    },
+    {
+      "label": "HDR",
+      "match": "^HDR$",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://cdn.jsdelivr.net/gh/Duckonquack/Nuvio@main/color/color-HDR.svg",
+      "color": "#cba6f7",
+      "border": "#cba6f7"
+    },
+    {
+      "label": "HLG",
+      "match": "^HLG$",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/visual/hlg.png?rev=f541e9a668fb",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "10bit",
+      "match": "^10bit$",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-10bit.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "SDR",
+      "match": "^SDR$",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-SDR.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "AI",
+      "match": "^AI$",
+      "fields": [
+        "visualTags"
+      ],
+      "group": "visual",
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/visual/ai.png?rev=01339815ac2c",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "ATMOS TRUEHD",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)Atmos(?!\\S))(?=[\\s\\S]*(?<!\\S)TrueHD(?!\\S))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/audio/dolby-atmos-truehd.png?rev=392b4d3d7786",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "DTS:X HD MA",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DTS:X(?!\\S))(?=[\\s\\S]*(?<!\\S)DTS\\-HD MA(?!\\S))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/audio/dts-x-hd-ma.png?rev=e33a0d0c764a",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "ATMOS DIGITAL+",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)Atmos(?!\\S))(?=[\\s\\S]*(?<!\\S)DD\\+(?!\\S))(?![\\s\\S]*(?<!\\S)TrueHD(?!\\S))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/audio/dolby-atmos-digital-plus.png?rev=01dd33497362",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "DTS:X HD",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DTS:X(?!\\S))(?=[\\s\\S]*(?<!\\S)DTS\\-HD(?!\\S))(?![\\s\\S]*(?<!\\S)DTS\\-HD MA(?!\\S))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/audio/dts-x-hd.png?rev=215ca4472a5f",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "Atmos",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)Atmos(?!\\S))(?![\\s\\S]*(?<!\\S)TrueHD(?!\\S))(?![\\s\\S]*(?<!\\S)DD\\+(?!\\S))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/audio/dolby-atmos.png?rev=6b4f42cac5e6",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "DTS:X",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DTS:X(?!\\S))(?![\\s\\S]*(?<!\\S)DTS\\-HD MA(?!\\S))(?![\\s\\S]*(?<!\\S)DTS\\-HD(?!\\S))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/audio/dts-x.png?rev=034352dd5569",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "TrueHD",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)TrueHD(?!\\S))(?![\\s\\S]*(?<!\\S)Atmos(?!\\S))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-TrueHD.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "DTS-HD MA",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DTS\\-HD MA(?!\\S))(?![\\s\\S]*(?<!\\S)DTS:X(?!\\S))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-dtshdma.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "DTS-HD",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DTS\\-HD(?!\\S))(?![\\s\\S]*(?<!\\S)DTS:X(?!\\S))(?![\\s\\S]*(?<!\\S)DTS\\-HD MA(?!\\S))(?!(?=[\\s\\S]*(?:(?<!\\S)Atmos(?!\\S)|(?<!\\S)TrueHD(?!\\S)))(?=[\\s\\S]*(?<!\\S)FLAC(?!\\S)))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-dtshd.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "DD+",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DD\\+(?!\\S))(?![\\s\\S]*(?<!\\S)Atmos(?!\\S))(?![\\s\\S]*(?<!\\S)TrueHD(?!\\S))(?!(?=[\\s\\S]*(?:(?<!\\S)DTS:X(?!\\S)|(?<!\\S)DTS\\-HD MA(?!\\S)|(?<!\\S)DTS\\-HD(?!\\S)))(?=[\\s\\S]*(?<!\\S)FLAC(?!\\S)))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-DDPLUS.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "DTS-ES",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DTS\\-ES(?!\\S))(?![\\s\\S]*(?<!\\S)DTS:X(?!\\S))(?![\\s\\S]*(?<!\\S)DTS\\-HD MA(?!\\S))(?![\\s\\S]*(?<!\\S)DTS\\-HD(?!\\S))(?!(?=[\\s\\S]*(?:(?<!\\S)Atmos(?!\\S)|(?<!\\S)TrueHD(?!\\S)|(?<!\\S)DD\\+(?!\\S)))(?=[\\s\\S]*(?<!\\S)FLAC(?!\\S)))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/audio/dts-es.png?rev=cf3f4780ac09",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "DTS",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DTS(?!\\S))(?![\\s\\S]*(?<!\\S)DTS:X(?!\\S))(?![\\s\\S]*(?<!\\S)DTS\\-HD MA(?!\\S))(?![\\s\\S]*(?<!\\S)DTS\\-HD(?!\\S))(?![\\s\\S]*(?<!\\S)DTS\\-ES(?!\\S))(?!(?=[\\s\\S]*(?:(?<!\\S)Atmos(?!\\S)|(?<!\\S)TrueHD(?!\\S)|(?<!\\S)DD\\+(?!\\S)))(?=[\\s\\S]*(?<!\\S)FLAC(?!\\S)))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-dts.svg",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "DD",
+      "match": "(?<![\\s\\S])(?=[\\s\\S]*(?<!\\S)DD(?!\\S))(?![\\s\\S]*(?<!\\S)Atmos(?!\\S))(?![\\s\\S]*(?<!\\S)TrueHD(?!\\S))(?![\\s\\S]*(?<!\\S)DD\\+(?!\\S))(?!(?=[\\s\\S]*(?:(?<!\\S)DTS:X(?!\\S)|(?<!\\S)DTS\\-HD MA(?!\\S)|(?<!\\S)DTS\\-HD(?!\\S)|(?<!\\S)DTS\\-ES(?!\\S)|(?<!\\S)DTS(?!\\S)))(?=[\\s\\S]*(?<!\\S)FLAC(?!\\S)))",
+      "fields": [
+        "audioTags"
+      ],
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-DD.svg",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "7.1",
+      "match": "^7\\.1$",
+      "fields": [
+        "audioChannels"
+      ],
+      "group": "channels",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-71.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "6.1",
+      "match": "^6\\.1$",
+      "fields": [
+        "audioChannels"
+      ],
+      "group": "channels",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-61.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "5.1",
+      "match": "^5\\.1$",
+      "fields": [
+        "audioChannels"
+      ],
+      "group": "channels",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-51.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "2.0",
+      "match": "^2\\.0$",
+      "fields": [
+        "audioChannels"
+      ],
+      "group": "channels",
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/channels/2-0.png?rev=a37bf826fb2c",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    },
+    {
+      "label": "AV1",
+      "match": "^AV1$",
+      "fields": [
+        "encode"
+      ],
+      "group": "encode",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-AV1.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "HEVC",
+      "match": "^HEVC$",
+      "fields": [
+        "encode"
+      ],
+      "group": "encode",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-HEVC.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "AVC",
+      "match": "^AVC$",
+      "fields": [
+        "encode"
+      ],
+      "group": "encode",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-H264.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "XviD",
+      "match": "^XviD$",
+      "fields": [
+        "encode"
+      ],
+      "group": "encode",
+      "image": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/grey-XviD.svg",
+      "color": "#888d93",
+      "border": "#888d93"
+    },
+    {
+      "label": "DivX",
+      "match": "^DivX$",
+      "fields": [
+        "encode"
+      ],
+      "group": "encode",
+      "image": "https://raw.githubusercontent.com/kingsizew/badges/main/badge-images/encoder/divx.png?rev=b238b1cbe026",
+      "color": "#FFFFFF",
+      "border": "#FFFFFF"
+    }
+  ]
+}
